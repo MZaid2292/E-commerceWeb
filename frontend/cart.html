@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart - ShopHub</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="index.html">🛒 ShopHub</a>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="cart.html" class="nav-cart active">Cart <span id="cartCount">0</span></a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li id="authNav">
+          <a href="login.html" id="loginLink">Login</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Cart Section -->
+  <section class="cart-section">
+    <div class="container">
+      <h1>Shopping Cart</h1>
+
+      <div id="emptyCart" class="empty-cart">
+        <p>Your cart is empty</p>
+        <a href="index.html" class="btn btn-primary">Continue Shopping</a>
+      </div>
+
+      <div id="cartContent" class="cart-content hidden">
+        <div class="cart-items">
+          <h2>Items in Cart</h2>
+          <div id="cartItems" class="items-list">
+            <!-- Cart items will be loaded here by JavaScript -->
+          </div>
+        </div>
+
+        <div class="cart-summary">
+          <h2>Order Summary</h2>
+          <div class="summary-item">
+            <span>Subtotal:</span>
+            <span id="subtotal">$0.00</span>
+          </div>
+          <div class="summary-item">
+            <span>Shipping:</span>
+            <span>Free</span>
+          </div>
+          <div class="summary-total">
+            <span>Total:</span>
+            <span id="total">$0.00</span>
+          </div>
+          <button class="btn btn-primary btn-block">Proceed to Checkout</button>
+          <a href="index.html" class="btn btn-secondary btn-block">Continue Shopping</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loading Spinner -->
+  <div id="loadingSpinner" class="spinner hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

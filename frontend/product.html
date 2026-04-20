@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - ShopHub</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="index.html">🛒 ShopHub</a>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="cart.html" class="nav-cart">Cart <span id="cartCount">0</span></a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li id="authNav">
+          <a href="login.html" id="loginLink">Login</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Product Details -->
+  <section class="product-detail-section">
+    <div class="container">
+      <a href="index.html" class="back-link">← Back to Products</a>
+      
+      <div id="productDetail" class="product-detail">
+        <!-- Product details will be loaded here by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Loading Spinner -->
+  <div id="loadingSpinner" class="spinner hidden"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/product-detail.js"></script>
+</body>
+</html>
